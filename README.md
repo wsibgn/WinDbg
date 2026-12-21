@@ -1,6 +1,7 @@
 # WinDbg
 
-
+Download latest version from Releases:       
+https://github.com/wndbg/WinDbg/releases/tag/1.2606
 
 ## Introduction
 
